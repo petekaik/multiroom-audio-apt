@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>multiroom-audio-apt</title>
+<meta name="description" content="Signed apt repository with ARMv6 Raspberry Pi Zero/1 builds for Raspberry Pi OS trixie 32-bit: AirPlay 2 and Spotify Connect endpoint packages.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --fg: #1a1d21;
+    --muted: #5b6673;
+    --border: #e2e6ea;
+    --accent: #2f6f4f;
+    --code-bg: #0f1419;
+    --code-fg: #e6edf3;
+    --code-border: #273039;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --fg: #e6edf3;
+      --muted: #9aa5b1;
+      --border: #273039;
+      --accent: #58b088;
+      --code-bg: #010409;
+      --code-fg: #e6edf3;
+      --code-border: #273039;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 2.5rem 1rem;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.7rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  .tag { color: var(--muted); margin: 0 0 1.75rem; }
+  h2 { font-size: 1.05rem; margin: 1.75rem 0 .6rem; }
+  p { margin: .5rem 0; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.25rem;
+    margin: 1rem 0;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  td code { font-size: .88em; }
+  tr:last-child td { border-bottom: none; }
+  pre {
+    background: var(--code-bg);
+    color: var(--code-fg);
+    border: 1px solid var(--code-border);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    overflow-x: auto;
+    font-size: .85rem;
+    line-height: 1.5;
+  }
+  code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  .suites { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 520px) { .suites { grid-template-columns: 1fr; } }
+  .suite b { color: var(--accent); }
+  .fp { font-size: .82rem; color: var(--muted); word-break: break-all; }
+  footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>multiroom-audio-apt</h1>
+  <p class="tag">Signed apt repository with ARMv6 builds for Raspberry Pi Zero / 1, on Raspberry Pi OS trixie 32-bit.</p>
+
+  <p>These packages turn a Raspberry Pi into a multiroom audio endpoint with AirPlay 2 and
+  Spotify Connect. Each one is built unmodified from its upstream release tag, in a Raspbian
+  trixie armhf chroot under ARMv6 emulation.</p>
+
+  <div class="card">
+    <table>
+      <tr><th>Package</th><th>Provides</th></tr>
+      <tr><td><code>multiroom-endpoint</code></td><td>scripts, boot chime, stream switching, update agent</td></tr>
+      <tr><td><code>multiroom-shairport-sync</code></td><td>AirPlay 2</td></tr>
+      <tr><td><code>multiroom-nqptp</code></td><td>AirPlay 2 timing</td></tr>
+      <tr><td><code>multiroom-librespot</code></td><td>Spotify Connect</td></tr>
+    </table>
+  </div>
+
+  <h2>Install</h2>
+  <p>Add the signing key and the source, then install. This follows the <code>stable</code> suite.</p>
+  <pre><code>sudo install -d /usr/share/keyrings
+curl -fsSL https://gitpages.morgeweb.com/multiroom-audio-apt/multiroom-archive.gpg | sudo tee /usr/share/keyrings/multiroom-archive.gpg &gt;/dev/null
+sudo tee /etc/apt/sources.list.d/multiroom.sources &gt;/dev/null &lt;&lt;'EOF'
+Types: deb
+URIs: https://gitpages.morgeweb.com/multiroom-audio-apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/multiroom-archive.gpg
+EOF
+sudo apt update &amp;&amp; sudo apt install multiroom-endpoint</code></pre>
+
+  <h2>Suites</h2>
+  <div class="suites">
+    <div class="card suite"><b>stable</b><p>What devices should follow. Builds promoted after a soak on canary.</p></div>
+    <div class="card suite"><b>canary</b><p>Newest builds, for test devices only. Set <code>Suites: canary</code> to follow it.</p></div>
+  </div>
+
+  <h2>Verify</h2>
+  <p>Signing key fingerprint:</p>
+  <p class="fp">FC4E BB55 680B 9538 89FC&nbsp;&nbsp;45FD D7AB 43C0 6442 791B</p>
+
+  <footer>
+    <p>Packages are built in CI from upstream release tags.
+      Repository contents: <a href="https://github.com/petekaik/multiroom-audio-apt">petekaik/multiroom-audio-apt</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
