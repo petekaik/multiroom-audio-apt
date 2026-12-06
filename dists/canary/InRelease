@@ -4,41 +4,41 @@ Hash: SHA512
 Architectures: armhf all
 Codename: canary
 Components: main
-Date: Mon, 23 Nov 2026 13:35:11 +0000
+Date: Sun, 06 Dec 2026 18:25:21 +0000
 Label: multiroom-audio
 Origin: multiroom-audio
 Suite: canary
 MD5Sum:
- 66d7400bf9253152269c8bb64e53fff5             1244 main/binary-all/Packages
- 3110c99197f46b84755f3c579f0cac17              745 main/binary-all/Packages.gz
- 7dc60db76b5cc524a149404c3c2ac885             2914 main/binary-armhf/Packages
- 109bbdfa46b5385f774d1078ead126d2             1265 main/binary-armhf/Packages.gz
+ 65129ee23e53b144f06ecf079c04015e             1244 main/binary-all/Packages
+ 9b2fc19b6edda4a97bf4bf9c4dac2ac0              742 main/binary-all/Packages.gz
+ 97facee9c1c5954ba1aa5104cc1f4e3a             2914 main/binary-armhf/Packages
+ 42e1adf4323c9bc44d2be9f999b419ce             1266 main/binary-armhf/Packages.gz
 SHA1:
- 0db19a4b215dc89c29776f26c898b42adfac6c63             1244 main/binary-all/Packages
- 3d3ec9811e3a9023d1517de74d67bd2c259d63c7              745 main/binary-all/Packages.gz
- a85cf59fa7d06d419e0a8e913d4537204a50b125             2914 main/binary-armhf/Packages
- bb8c1d7f85db24ffd175bb0d124f4cf0f1da590c             1265 main/binary-armhf/Packages.gz
+ 7b23a1fed6ce730b070168dfdbeb29f79d7c1694             1244 main/binary-all/Packages
+ 07a7b97f94a8bb677fa430a44ffee9c199ce92cd              742 main/binary-all/Packages.gz
+ 87b75b7ca0b650780f50ec44a03c1d0f0db51218             2914 main/binary-armhf/Packages
+ 5a958fea667cdfc0967394cd20de0fc5ebed66c7             1266 main/binary-armhf/Packages.gz
 SHA256:
- 2654e022c111cc5ebd67348b1cee6e020de6adea4ac58dfcf547698d74116639             1244 main/binary-all/Packages
- 3f14cbaaf9366551331a968c330332162c3b59033ea624b69bd41bbfce18a721              745 main/binary-all/Packages.gz
- 7345b4865e8b9dd8072027d2426045ce9771e5f74cdb460bf34226e66a1c41ce             2914 main/binary-armhf/Packages
- 050ac597fca886aa185b63765c74621b76cc15822140b15e805ac3e6cef186ad             1265 main/binary-armhf/Packages.gz
+ 39bcc9b27761bf761a870e186baffb5cad98d2cf9d58dc8474b513c3fd4f71b2             1244 main/binary-all/Packages
+ 44ef2503422d1e1c04e100d44357622d0b25339db9577c0e0e3a3b8b0edb55b4              742 main/binary-all/Packages.gz
+ 8580ae64fede838dc558ad18a9bc81abb50ac5aa8853b9891e99add4b7013579             2914 main/binary-armhf/Packages
+ 6863c7db7fa9bcf9c0a58466ad695401295ffe7999cf0c2e83eaf7ed8fab2ea8             1266 main/binary-armhf/Packages.gz
 SHA512:
- 7d59ad4908378300654dc45d965f786576527e9643f186e7c5fcd891f286f52b83f108dce23072f51b6342d9a50999a82595052e415bc430123ea1d49de275cb             1244 main/binary-all/Packages
- 1520a695ffd6fe4a287c3fdc192bb6e19b89bf76e54f9be94d7fccb8bf8ac44983ba7bf2b7b01a2dbd4e488d5038f30667149deef43fd20707bbde516d25c30c              745 main/binary-all/Packages.gz
- cb0f68b24f6dd1f7b92dc860a94a458082d680de79e867f7d52948657b23d1bd86d5507f5a0744b62392cdf2d20bcf29f1f557851d732c53fe571f826d3ea263             2914 main/binary-armhf/Packages
- cbc6f1e4e61d3c48fdbd5de6ca3532cf51c2120a2098371d2ff69a8f5d834ce8e16faa9abe4b53ed1ffb69230881e48b10fd4be7b8f5542df505866e7294beef             1265 main/binary-armhf/Packages.gz
+ 582e7e7db892f829d443bc210379e79e1dafd926ed7f7d7cd423f2b016ce078404f290a7438b6fe3d3f9d0306cf0498981552601f0742749211f83974507705d             1244 main/binary-all/Packages
+ 15922b46fec9c4c85afbdca496b3e745fa4674ebb3d78097eecb53fa62a1da00a5a24fbaa3512fa22b30a7383a3a5827aa9843fbdd5f221b89ab884513d237c7              742 main/binary-all/Packages.gz
+ ec4ed2eddf63b4549d4f13859ef122c04c3f6dd4d7869a79a56f2894e52aae26bb571b077f8db39590ec7fb82dcfbba0edcfd101f92aa40d50b0de166ea09ee0             2914 main/binary-armhf/Packages
+ 6aa4e6fd4ebc2590daca204ea2904887bdcddf12268030900cdef19a8f837678f1ea3a7685d0e4d4c06d0f2411d8947b31002ebd49e2acdf2df3456e0d5050c1             1266 main/binary-armhf/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE/E67VWgLlTiJ/EX916tDwGRCeRsFAmsEQQ8ACgkQ16tDwGRC
-eRvBxgwAlxmsfJwLDygF1njZFLj1XHN3D/plXmKcKodua1ScjApTDcq/DI9iIwdA
-H9gFPuLX0rxW0wYyi/xgGyH8T5EHUXo0qS96pIJWDQFwDnd7GsTVisXMepeELfZv
-t9MWsNl9t72UsbCNUpDZsyaLPjTqfouBeNfWqyzMyQKkN3T0dlMw+wd7507xiYpd
-EsbY9ZGBnGSKEE9LRVg8AUBSxvxR1V40WqMpEuui7nVybyihQ0FEC0Edwg1ID6tA
-kL6rw0I93CiW8CLDOvnKWoU0+g6CDUmmq1NKhLro00vzEJ47R9bwMQnja/kUIflW
-cPibtpuZgqpsM+Ye3zmYzlVX0gnyUY9JAi2blw1MyJ9rnHPc7AdFNZvnAaa0RY50
-54RL0ScqPQOAblt0jC2w1os7E63wO52JrP/I9B6mcIQMsjQ10T6gwVAtPV7ABzSc
-pLVFxDQPBrVdEGFDln4egD2YGCedKuJnvO7kPRDo6GNhKW2QxJGK7HMLszHFzskk
-DEwmLOC4
-=CWAw
+iQGzBAEBCgAdFiEE/E67VWgLlTiJ/EX916tDwGRCeRsFAmsVqJEACgkQ16tDwGRC
+eRscEgv/d/d3RwHgOFd1LF/atLduZf+VlsbGjwu3ZGXlEw+jteVnf5N2xg9LsG8H
+hJywKFvGtxIWH5kao04ntVwtpW0e1KYY2z3Qxgo7vYVktgFRz6l7y86Ja/NC0tT0
+GS8wQdPuTioreXJPeJdq0zDhJ9w50acNA/NXFuAIvleSa7z4cbofAEeklfbmBxYf
+ueNzabuNeerhnQClQaoD8IIPqhoPMP0zViXi3A5EW5cY/P4tRDDke59FIrk1nkN2
+nOju9zfFqY4D31jxuws/znbH0L6rKh1B1xz+dHRUaHnBdELB/sUwXjatMBAqku1o
+lp/5SntMP3OMTuHjJ+apSpbfVDUYdM9q5Yx5AX+ARbtnHDWYcLkYAZSv8ZPF/6DU
+rPApQ9Nc63tuZgNf4db3oaWQTi0Os7rGrC1Z6td5d4NpVr/4VbNPlonmAG/emDkK
+mGcanr5CF9jp0asJSpWtW2Z+YjbYpHWP5+VBJ/MLqqz30s64scpf+f8CawzUC44S
+11ju92UR
+=t9HB
 -----END PGP SIGNATURE-----

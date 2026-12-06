@@ -1,60 +1,60 @@
 Package: multiroom-librespot
 Architecture: armhf
-Version: 0.8.0-19
+Version: 0.8.0-23
 Priority: optional
 Section: sound
 Maintainer: multiroom-audio <noreply@example.invalid>
 Depends: libasound2t64, libc6, libgcc-s1
-Filename: pool/main/m/multiroom-librespot/multiroom-librespot_0.8.0-19_armhf.deb
-Size: 5290662
-MD5sum: 5d814d54955400374d5052705824283a
-SHA1: cf9cf3ba39f0c02931afbef5c97e92f7832b4369
-SHA256: c8ab0fe05136b1c4f1487c1201c641fa007a09d2c15ae28bda40d756c38a0ae4
-SHA512: 52fedebbb6f9cb96ad1856be3e44e74842d55612fdd0d6fadb119d0f8140959f6752cb80cb36c130f5473179d1e0eec57a9e7cdf397d13436a6a7645dc8a3689
+Filename: pool/main/m/multiroom-librespot/multiroom-librespot_0.8.0-23_armhf.deb
+Size: 5287550
+MD5sum: 99adc72c8f833bce7d29ac5c6546feaa
+SHA1: c085e50287ea02108ab48f0ef2c12ef4723157a2
+SHA256: 92940bcf65c30f0da192c8bfc0925b08d9108e8aa2142d918ed9ab926751c77b
+SHA512: 8b0de9ce81d984a849b5116787fced94051e8b0394c243dd191cab0cec7e6493324226dee8ce7a3bd03f4488dd41e4c27dd9c8d18b0a8c58e03b2fe9640edf59
 Homepage: https://github.com/librespot-org/librespot
 Description: Spotify Connect receiver for the multiroom-audio endpoint
- Built from upstream librespot 0.8.0-19 for Raspberry Pi OS trixie ARMv6
+ Built from upstream librespot 0.8.0-23 for Raspberry Pi OS trixie ARMv6
  with the rustls, ALSA and Avahi features used by scripts/setup.sh, and
  installed under /usr/local. Enables no units.
 
 Package: multiroom-nqptp
 Architecture: armhf
-Version: 1.2.9-19
+Version: 1.2.9-23
 Priority: optional
 Section: sound
 Maintainer: multiroom-audio <noreply@example.invalid>
 Depends: libc6
 Conflicts: nqptp
 Replaces: nqptp
-Filename: pool/main/m/multiroom-nqptp/multiroom-nqptp_1.2.9-19_armhf.deb
-Size: 17372
-MD5sum: 01e687073fb7bf8e52ef5d1d9774fa4b
-SHA1: 209f87634b5c76c0fdefbea795b531bf5c244002
-SHA256: 3b460f280abfc91f70c8935002a3ebdd8e3a69b718add4fd5ca68f52e8accabf
-SHA512: 74dc90a0cf7b303b002a8f540c3188cb3c03f3c659f63dff70905bf1b5aa40a0575770ec3d3f071fb5e9cb2471cdc59f3a03818861775be3e716b8e52e9cc99c
+Filename: pool/main/m/multiroom-nqptp/multiroom-nqptp_1.2.9-23_armhf.deb
+Size: 17388
+MD5sum: ff8d682fd63445fa428a3bff4cd068dc
+SHA1: 9874d91fe75f68f9e48c82a411d019a286e4c4a7
+SHA256: 34aad26daac304146dc18795e9209ff7b85c7335430206910ea94cc5721112d0
+SHA512: a33c87982eb9c074976cf854b40d51bd54af0c94077fb424a7c614386e459f5d3e90464434a14cbacb9d6893f15105a5f602d159533e76cee68db9bc04b531e5
 Homepage: https://github.com/mikebrady/nqptp
 Description: AirPlay 2 timing daemon for the multiroom-audio endpoint
- Built from upstream nqptp 1.2.9-19 for Raspberry Pi OS trixie ARMv6 and
+ Built from upstream nqptp 1.2.9-23 for Raspberry Pi OS trixie ARMv6 and
  installed under /usr/local, matching scripts/setup.sh. Enables no units.
 
 Package: multiroom-shairport-sync
 Architecture: armhf
-Version: 5.6.3-19
+Version: 5.6.3-23
 Priority: optional
 Section: sound
 Maintainer: multiroom-audio <noreply@example.invalid>
 Depends: libasound2t64, libavahi-client3, libavahi-common3, libavcodec61, libavutil59, libc6, libconfig11, libgcc-s1, libgcrypt20, libplist-2.0-4, libpopt0, libsodium23, libsoxr0, libssl3t64, libswresample5, libuuid1
 Conflicts: shairport-sync
 Replaces: shairport-sync
-Filename: pool/main/m/multiroom-shairport-sync/multiroom-shairport-sync_5.6.3-19_armhf.deb
-Size: 240176
-MD5sum: d71bb226b0d08129293e6d68160a5dd0
-SHA1: 410c2cf09d78cbf8939f5f96d35e61395c93ed4a
-SHA256: b812bedbfb3b2ce722a2734cf77f4480822bdf417e338c97776425ddbd2ae323
-SHA512: 239b149fa9a44297fc8e636530cfd388ba766901a22ee82e786f2d9dfd48af6187a6d06c13d6f5be6b115d1994b38fabbd191dcfc636ec02421fd2a0b21d8b95
+Filename: pool/main/m/multiroom-shairport-sync/multiroom-shairport-sync_5.6.3-23_armhf.deb
+Size: 240228
+MD5sum: 2e64bdca4cd9e19f04aad3a0225dcf15
+SHA1: 0d387d1f1c66b41dfc14dfaf373e4c777e129e4c
+SHA256: a5c043eba986d869803d69a61d64219a410fb39933e4ae41096009bc4bc02b06
+SHA512: af79bc75b525958d408faf6e94d38c54e663ace2940436a42ca5a1814a5f1b313a57214fd9691edf5ec3610e825945aff7a1039b8ff8718db0abc8d837649acd
 Homepage: https://github.com/mikebrady/shairport-sync
 Description: AirPlay 2 receiver for the multiroom-audio endpoint
- Built from upstream shairport-sync 5.6.3-19 for Raspberry Pi OS trixie
+ Built from upstream shairport-sync 5.6.3-23 for Raspberry Pi OS trixie
  ARMv6 and installed under /usr/local, matching scripts/setup.sh. The
  postinst creates the shairport-sync system user but enables no units.
 
