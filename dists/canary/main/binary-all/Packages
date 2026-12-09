@@ -1,17 +1,17 @@
 Package: multiroom-endpoint
 Architecture: all
-Version: 1.0-27
+Version: 1.0-28
 Priority: optional
 Section: sound
 Maintainer: multiroom-audio <noreply@example.invalid>
 Depends: multiroom-librespot, multiroom-shairport-sync, multiroom-nqptp, avahi-daemon, alsa-utils, sudo, util-linux, curl
 Recommends: avahi-utils
-Filename: pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-27_all.deb
-Size: 108324
-MD5sum: f11c724b1e743f711e42f1afbef320e4
-SHA1: 753ccb94ddc959bb64566b72896d9f479cc5f376
-SHA256: 2168e00e5ab0fb26d7777d353b6841d8212b5ad584ef13f3cbce917378323fe7
-SHA512: 8c63c0c8b07bf7a7205606837bd8ae6e96be37660ddd85eed0a4656c98d7a626c45457df7d12afd0e9a51babb4379bb144cc947fe90ee5b8982d5a68679f2bdb
+Filename: pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-28_all.deb
+Size: 108450
+MD5sum: f8471fd8d5a32c67a265f1bd1305a70d
+SHA1: 346a868b142ccd68fdc1e9111db8e7a6f826f298
+SHA256: 21f670428e3dfe099592195523e1eaa3c43b363b8977de39624777d1b17361ce
+SHA512: a89f2b11df92ae8bd8b951901b02d86caf37d3131a53385da9a25abaa5fcebc0ebcca275b50bc4ed6da60d94ad0122cd7bdab2470130403b41ee95e643c73f8a
 Description: Configuration and glue for the multiroom-audio endpoint
  The architecture-independent half of a multiroom-audio endpoint: the
  audio-claim, ready-chime, chime-gate, multiroom-update and readonly-root
