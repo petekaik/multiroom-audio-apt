@@ -1,4 +1,4 @@
-pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-34_all.deb	2026-12-14T12:20:51Z
-pool/main/m/multiroom-librespot/multiroom-librespot_0.8.0-34_armhf.deb	2026-12-14T12:20:52Z
-pool/main/m/multiroom-nqptp/multiroom-nqptp_1.2.9-34_armhf.deb	2026-12-14T12:20:52Z
-pool/main/m/multiroom-shairport-sync/multiroom-shairport-sync_5.6.3-34_armhf.deb	2026-12-14T12:20:52Z
+pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-37_all.deb	2026-12-14T23:28:42Z
+pool/main/m/multiroom-librespot/multiroom-librespot_0.8.0-37_armhf.deb	2026-12-14T23:28:42Z
+pool/main/m/multiroom-nqptp/multiroom-nqptp_1.2.9-37_armhf.deb	2026-12-14T23:28:42Z
+pool/main/m/multiroom-shairport-sync/multiroom-shairport-sync_5.6.3-37_armhf.deb	2026-12-14T23:28:42Z
