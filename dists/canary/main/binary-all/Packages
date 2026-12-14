@@ -1,23 +1,24 @@
 Package: multiroom-endpoint
 Architecture: all
-Version: 1.0-28
+Version: 1.0-34
 Priority: optional
 Section: sound
 Maintainer: multiroom-audio <noreply@example.invalid>
-Depends: multiroom-librespot, multiroom-shairport-sync, multiroom-nqptp, avahi-daemon, alsa-utils, sudo, util-linux, curl
+Depends: multiroom-librespot, multiroom-shairport-sync, multiroom-nqptp, avahi-daemon, alsa-utils, sudo, util-linux, curl, rsyslog
 Recommends: avahi-utils
-Filename: pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-28_all.deb
-Size: 108450
-MD5sum: f8471fd8d5a32c67a265f1bd1305a70d
-SHA1: 346a868b142ccd68fdc1e9111db8e7a6f826f298
-SHA256: 21f670428e3dfe099592195523e1eaa3c43b363b8977de39624777d1b17361ce
-SHA512: a89f2b11df92ae8bd8b951901b02d86caf37d3131a53385da9a25abaa5fcebc0ebcca275b50bc4ed6da60d94ad0122cd7bdab2470130403b41ee95e643c73f8a
+Filename: pool/main/m/multiroom-endpoint/multiroom-endpoint_1.0-34_all.deb
+Size: 109402
+MD5sum: f1541c59044c7dbece8c3c95f253d651
+SHA1: a74e33e24806d0eba1661b7655b5c169701e95df
+SHA256: 366c755303f42e1dd0e84957e0e80c2f4529f0320ee7f1aca25f42075003af01
+SHA512: 9975edba6c647f74c973239d2321cafe2b4cd2e1adc571bdf8957f1178f6ac1978f2a2142042c4ff7310c2b8ec5b28cd8924c80c98367f553e28b7bc23eb2015
 Description: Configuration and glue for the multiroom-audio endpoint
  The architecture-independent half of a multiroom-audio endpoint: the
  audio-claim, ready-chime, chime-gate, multiroom-update and readonly-root
  helpers, the boot/tuning scripts, the ready/fail chimes, the static systemd
- units, sudoers and tmpfiles rules, the per-device config templates, the apt
- archive public key and the multiroom-configure command. Everything is
+ units, sudoers and tmpfiles rules, the per-device config templates, the
+ rsyslog forward template, the apt archive public key and the
+ multiroom-configure command. Everything is
  installed under /usr/local and /usr/share, matching scripts/setup.sh.
  The three compiled programs are separate packages.
 
