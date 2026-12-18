@@ -1,27 +1,27 @@
 Architectures: armhf all
 Codename: stable
 Components: main
-Date: Sat, 12 Dec 2026 20:53:59 +0000
+Date: Fri, 18 Dec 2026 11:27:54 +0000
 Label: multiroom-audio
 Origin: multiroom-audio
 Suite: stable
 MD5Sum:
- 875bc2b8725c8128b1f8ea2e0cf58e2b             1244 main/binary-all/Packages
- 76b3c8639240914b52cff570e5a33afc              743 main/binary-all/Packages.gz
- b0073e98200b5929e1f63763eab9c632             2914 main/binary-armhf/Packages
- 586bf39129cb497f1cbdb5d16bce003f             1266 main/binary-armhf/Packages.gz
+ 000068784bd885dea965212c8e699148             1297 main/binary-all/Packages
+ 1c352e0350b6e15d6c351356ad48f84a              761 main/binary-all/Packages.gz
+ 12822c692b4e6bae3249b9aa2530bc09             2914 main/binary-armhf/Packages
+ a46b5d32db83f69b39dd57fecfb20c9e             1267 main/binary-armhf/Packages.gz
 SHA1:
- 5b3fa9e2e7a10a9f8b3ceb3417a1cc253a5f157c             1244 main/binary-all/Packages
- c1488c2915cf643f70f37c84e432a5cc03011601              743 main/binary-all/Packages.gz
- ddb913ed62539a51f9cc8bc48f9c9a267ed4285b             2914 main/binary-armhf/Packages
- a58ddce74255a4ed900e2fa20c14d1a98d97a968             1266 main/binary-armhf/Packages.gz
+ cd16c5a3e9ca1e3cb80d2615dc3110d85d5643f6             1297 main/binary-all/Packages
+ 8163977b4457362ce6ae55723b755bedcf14afef              761 main/binary-all/Packages.gz
+ 202fcdbdb6f23e87b0fae7865666b9331d1276df             2914 main/binary-armhf/Packages
+ 7cd838b87f5c56f2eb7e9d060ca9ce8069631975             1267 main/binary-armhf/Packages.gz
 SHA256:
- dc189cc4a41177d11c114efb2105e76740fa4594293cb6a30335f940ebc6d550             1244 main/binary-all/Packages
- c20cf0be04b48d7238f3e903705401b439d5428bdeac404f1108b29fa809dd01              743 main/binary-all/Packages.gz
- 84a418abab4414737d9951a65544de05cbb6b2199d0e4ffbed526e37c1182cd4             2914 main/binary-armhf/Packages
- 1372b2251ffe54131d6f8ef275a1ed4000d017d20a62c83206277c0dafa6b8f9             1266 main/binary-armhf/Packages.gz
+ b1add6f76d745535ffba06cc3573344bc420b98c429ec1517252a137f3026fa1             1297 main/binary-all/Packages
+ d972f90337eaf90a1d602fb9a296d1a4dc3889315cb736fd8c6e1bca407e64af              761 main/binary-all/Packages.gz
+ a38b86d2f19be3c08d34cfa87c8b5d67c6949364df0b823a0a217ebfb3a50aaf             2914 main/binary-armhf/Packages
+ d62175db00ba43a8617485f3f4e550792d9d7e3fbf1b43aead708f77b11c6bfc             1267 main/binary-armhf/Packages.gz
 SHA512:
- 530a0a37df8c35d01bd1e8ace4efd842ecd652d50eb71500f1c7552e3b887a82ad97c9dde81bcc817b8ba060b1867048a0ba8b211027e575b31875eaa0d99a47             1244 main/binary-all/Packages
- e1b176c227ca805236cca0ab4dd9ada3a38c05021627ba0cba5da0c0f1906abed3074eb0761beb7b8f441899237ca2df7a5d641f1062bfbde5c2c9e72e7e766f              743 main/binary-all/Packages.gz
- 6c03f05a3c7326453cbc40894ba56ca60d300a50c40623a441595872c4e5c02251ad40945d79fcbbb60051d3a6ad87e127ff369d1e7a3a718b002a2d89533761             2914 main/binary-armhf/Packages
- 82a722d84cb0e668d1d4deb1c5326bf1e5f910e120ea06f6d9542d8b1db89c5dab4b0fd72751e21fa249ec8c6d4a625128292bb3d95505fc0cf947496825800f             1266 main/binary-armhf/Packages.gz
+ a388a8882cca9782b6234120b9abbfe079e29a23ecf526a1b2c58c86ab59f33ddda65800a296ce273ba4783e15c925190a7be81e0fae02030265d18ff279f532             1297 main/binary-all/Packages
+ cb774be2647dda55264ec50c9f08061985ab110861ea3ea32dee3d41d6153484b975444813e687ba8cdf846f5a979e71f6efc31ef58fd29bc78b12bc2213e063              761 main/binary-all/Packages.gz
+ 9d7ab741363942b73bc8b0e98c5bfcea666e7bf1b5cf4f76cdcc0f6b0053a7490ad7754469e382cb83c11c8ad50dd1d6c6a98a30f5e2bc6de7921050c9067aa3             2914 main/binary-armhf/Packages
+ ab9b37460b7c9dad9c7f254f37ee98ef006695255df2aaf9161e467cdea2e545e90ebebbcf9b88f964763295db365a37a751068bf2aa05abb602e744856d5079             1267 main/binary-armhf/Packages.gz
